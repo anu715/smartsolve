@@ -1,0 +1,34 @@
+# Dependencies
+frontend/node_modules
+.venv
+.vite
+
+# Sensitive files - DO NOT COMMIT
+*.env
+.env.*
+backend/tokens.json
+backend/firestore-key.json
+backend/client-secret.json
+backend/.env
+agent/firestore-key.json
+agent/client-secret.json
+agent/.env
+
+# Deprecated/temp directories
+smartsolveagent/
+routes.txt
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Build outputs
+frontend/dist/
+frontend/build/
+
+# IDE
+.vscode/
+.idea/
+
+# Test files
+test_*.py
